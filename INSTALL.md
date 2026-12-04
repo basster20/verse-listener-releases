@@ -1,16 +1,16 @@
 # Installing and running VSL
 
-> **VSL 1.0.0 is available.** Download it from the
-> [release](https://github.com/basster20/verse-listener-releases/releases/tag/v1.0.0). The installer is `VSL-Setup-1.0.0-x64.exe`
-> (1,073,616,229 bytes, SHA-256 `5c7cf8c0eb60fcc3e7446881fab836858e2c4aef39d196aa5d6cc3e8ab835599`); the portable archive is
-> `VSL-Portable-1.0.0-x64.zip` (1,208,330,339 bytes, SHA-256 `6be94e2520df689c194cfce2744957716a2f010f1715eb9b5c5b018bfb61a58d`).
+> **VSL 1.0.1 is available.** Download it from the
+> [release](https://github.com/basster20/verse-listener-releases/releases/tag/v1.0.1). The installer is `VSL-Setup-1.0.1-x64.exe`
+> (1,073,642,978 bytes, SHA-256 `7f898594322800f0e931c886dc82330f3ad97deb9c046edeb3c01d2da65b515d`); the portable archive is
+> `VSL-Portable-1.0.1-x64.zip` (1,208,332,366 bytes, SHA-256 `fecdd1c042c1fe46c9773ed82c10a9ad973164fc2086f9f6376272d004fb1d34`).
 
 VSL needs no Python, no Git and no development tools. Everything it requires is
 inside the installer or the portable archive.
 
 ## Option 1 — Installer (recommended)
 
-1. Download [`VSL-Setup-1.0.0-x64.exe`](https://github.com/basster20/verse-listener-releases/releases/download/v1.0.0/VSL-Setup-1.0.0-x64.exe).
+1. Download [`VSL-Setup-1.0.1-x64.exe`](https://github.com/basster20/verse-listener-releases/releases/download/v1.0.1/VSL-Setup-1.0.1-x64.exe).
 2. Verify its SHA-256 against `CHECKSUMS.sha256`.
 3. Run it. It installs **per user** into
    `%LOCALAPPDATA%\Programs\VSL` and needs no administrator rights. Installing
@@ -32,7 +32,7 @@ yourself if you want a clean slate.
 
 ## Option 2 — Portable
 
-1. Download [`VSL-Portable-1.0.0-x64.zip`](https://github.com/basster20/verse-listener-releases/releases/download/v1.0.0/VSL-Portable-1.0.0-x64.zip).
+1. Download [`VSL-Portable-1.0.1-x64.zip`](https://github.com/basster20/verse-listener-releases/releases/download/v1.0.1/VSL-Portable-1.0.1-x64.zip).
 2. Extract the **whole** archive to a folder you can write to. A path with
    spaces is fine; do not run from inside the ZIP.
 3. Run `VSL.exe`.
@@ -56,7 +56,7 @@ settings folder. To remove it, delete the folder.
 
 | Symptom | Cause and fix |
 |---|---|
-| "Semantic resources missing" in diagnostics | Expected in this build; semantic paraphrase retrieval is not included. Reference, quotation and full-text retrieval still work. |
+| "Semantic resources missing" in diagnostics | The semantic pack ships with 1.0.1; if this appears, reinstall. Reference, quotation and full-text retrieval still work. |
 | NDI not listed in Outputs | The NDI runtime is bundled, but NDI needs a receiver on the same network. Check the Outputs panel for the specific reason. |
 | No audio levels | The selected channel is silent or the device is exclusive to another application. Re-check **Settings → Audio**. |
 | Output window on the wrong display | Choose the display in **Outputs**; the operator window and the output window are independent. |

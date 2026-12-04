@@ -1,16 +1,14 @@
-# VSL 1.0.0 - Windows x64 - built 2026-12-04
+# VSL 1.0.1 - Windows x64 - built 2026-12-04
 #
 # Status: PUBLISHED. These are the hashes of the two published artifacts.
-# The installer was rebuilt on 2026-12-04 with a scoped uninstall process
-# check; the application payload inside it is unchanged.
 #
 # Verify on Windows:
-#   Get-FileHash .\VSL-Setup-1.0.0-x64.exe -Algorithm SHA256
+#   Get-FileHash .\VSL-Setup-1.0.1-x64.exe -Algorithm SHA256
 # Verify on Linux/macOS:
 #   sha256sum -c CHECKSUMS.sha256
 
-5c7cf8c0eb60fcc3e7446881fab836858e2c4aef39d196aa5d6cc3e8ab835599  VSL-Setup-1.0.0-x64.exe
-6be94e2520df689c194cfce2744957716a2f010f1715eb9b5c5b018bfb61a58d  VSL-Portable-1.0.0-x64.zip
+7f898594322800f0e931c886dc82330f3ad97deb9c046edeb3c01d2da65b515d  VSL-Setup-1.0.1-x64.exe
+fecdd1c042c1fe46c9773ed82c10a9ad973164fc2086f9f6376272d004fb1d34  VSL-Portable-1.0.1-x64.zip
 
 # Component checksums (identical in both artifacts)
 
@@ -24,7 +22,7 @@ ad1dfee81a70f7944b9b9d1cc6e48075b832881cf33fab2f2b248be78f3f0043  model_q4.onnx
 0ba94cd31caa033f18063f40fada051164f14adfab303962738c0a410e25480f  verses_mapsorted_f32.bin
 eb7ca835142edef6addb610e083a9acd5496af6525f9ba54a6bbe06e97e70c66  dual_embeddinggemma_map.json
 
-# Bible corpora (assets/bible/SHA256SUMS)
+# Bible corpora (assets/bible/SHA256SUMS) - allowlisted editions only
 13890322a3ec4162b271f976478612b2e5e5f60f9e02127ac81566ff046055d9  kjv.json
 07c406e4f5a442b62c6a7367934d7203e1d297f45b5885a18d7224004247c2bc  asv.json
 01d7c2bf2c2438852bb0696c910982ccc3ac6325bf318eeb6b843b68849f953c  yoruba.json
