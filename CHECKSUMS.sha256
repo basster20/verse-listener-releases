@@ -1,29 +1,26 @@
 # VSL 1.0.0 - Windows x64 - built 2026-12-04
 #
-# Status: BUILT AND VERIFIED, NOT YET PUBLISHED.
-# These hashes describe the current build. They are recorded here so a build
-# can be verified whenever it is published. See the release status section of
-# README.md before expecting a download.
-#
-# The two artifact hashes changed on 2026-12-04 in a notices-only rebuild: the
-# Figtree typeface was given its own OFL file and its exact upstream copyright
-# statement. No application code, speech model, corpus or
-# configuration changed, and the component checksums below are identical to the
-# previous build - which is what makes the cause of the difference verifiable
-# rather than merely asserted.
+# Status: PUBLISHED. These are the hashes of the two published artifacts.
 #
 # Verify on Windows:
 #   Get-FileHash .\VSL-Setup-1.0.0-x64.exe -Algorithm SHA256
 # Verify on Linux/macOS:
 #   sha256sum -c CHECKSUMS.sha256
 
-cd2a5c944a6b5a2fc6fe9734da112c792311a78149708cbca3d57bd801d027de  VSL-Setup-1.0.0-x64.exe
-f67d482f5d0652054723d4ec359d6e65e6062b335039ce03416fa77a3303414d  VSL-Portable-1.0.0-x64.zip
+913e3044766f8b8f02ae2e00f32fc29bf98a87ae405f9891ce401b2f106a18a9  VSL-Setup-1.0.0-x64.exe
+6be94e2520df689c194cfce2744957716a2f010f1715eb9b5c5b018bfb61a58d  VSL-Portable-1.0.0-x64.zip
 
 # Component checksums (identical in both artifacts)
 
 # Speech model: models/nvidia/nemotron-speech-streaming-en-0.6b/ebe59e5a817142986528bbbee5dba8db7b38ed50/nemotron-speech-streaming-en-0.6b.q8_0.gguf
 d9a01898d2a611c8764e23a1c2f45e70bbd5a425dc4de93692ac951dd603812d  nemotron-speech-streaming-en-0.6b.q8_0.gguf
+
+# Semantic pack: semantic/
+ad1dfee81a70f7944b9b9d1cc6e48075b832881cf33fab2f2b248be78f3f0043  model_q4.onnx
+599962c3143b040de2dd05e5975be3e9091dd067cacc6a8f7186e3203bab9e02  model_q4.onnx_data
+4dda02faaf32bc91031dc8c88457ac272b00c1016cc679757d1c441b248b9c47  tokenizer.json
+0ba94cd31caa033f18063f40fada051164f14adfab303962738c0a410e25480f  verses_mapsorted_f32.bin
+eb7ca835142edef6addb610e083a9acd5496af6525f9ba54a6bbe06e97e70c66  dual_embeddinggemma_map.json
 
 # Bible corpora (assets/bible/SHA256SUMS)
 13890322a3ec4162b271f976478612b2e5e5f60f9e02127ac81566ff046055d9  kjv.json

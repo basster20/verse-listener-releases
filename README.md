@@ -13,27 +13,29 @@ publishes approved Windows binaries, checksums and documentation.
 ## Download VSL for Windows
 
 <p align="center">
-  <strong>Download not yet available</strong><br>
-  <sub>No Windows build has been published. Nothing on this page downloads VSL.</sub>
+  <a href="https://github.com/basster20/verse-listener-releases/releases/download/v1.0.0/VSL-Setup-1.0.0-x64.exe">
+    <strong>Download VSL 1.0.0 for Windows (64-bit installer)</strong>
+  </a><br>
+  <sub>Windows 11 x64 &middot; 1,073,614,620 bytes &middot; SHA-256 <code>913e3044&hellip;18a9</code></sub>
 </p>
 
 | | |
 |---|---|
-| **Build status** | **Ready.** Version **1.0.0** was built and verified on Windows 11 x64 — the installer installed, launched and uninstalled cleanly, and the portable archive extracted to a path with spaces and launched. |
-| **Public distribution status** | **Not approved.** The conditions in [Release status](#release-status) are unresolved, so no binary is offered here. |
+| Version | **1.0.0** |
+| Installer | [`VSL-Setup-1.0.0-x64.exe`](https://github.com/basster20/verse-listener-releases/releases/download/v1.0.0/VSL-Setup-1.0.0-x64.exe) — 1,073,614,620 bytes |
+| Portable (alternative) | [`VSL-Portable-1.0.0-x64.zip`](https://github.com/basster20/verse-listener-releases/releases/download/v1.0.0/VSL-Portable-1.0.0-x64.zip) — 1,208,330,339 bytes |
+| SHA-256 checksums | [`CHECKSUMS.sha256`](CHECKSUMS.sha256) |
+| Release notes | [`RELEASE_NOTES.md`](RELEASE_NOTES.md) |
+| Installation | [`INSTALL.md`](INSTALL.md) |
 
-The button that will appear here is deliberately **inactive**. There is no
-installer asset to link to, and this page will not link to one until it is
-genuinely downloadable without authentication.
-
-When the release is published it will consist of exactly two artifacts:
+Both archives contain the same application build, the Nemotron speech model, the
+Bible corpus **and the offline semantic retrieval pack**. No Python, no Git and
+no network connection are required.
 
 | Artifact | Purpose |
 |---|---|
-| `VSL-Setup-<version>-x64.exe` | Recommended. Per-user installer, Start Menu shortcut, optional desktop shortcut, normal uninstall. No administrator rights required. |
-| `VSL-Portable-<version>-x64.zip` | Extract and run. No installation, no registry use beyond user settings. |
-
-Both contain the same verified application build, model and Bible corpus.
+| `VSL-Setup-1.0.0-x64.exe` | Recommended. Per-user installer, Start Menu shortcut, optional desktop shortcut, normal uninstall. No administrator rights required. |
+| `VSL-Portable-1.0.0-x64.zip` | Extract and run. No installation, no registry use beyond user settings. |
 
 ---
 
@@ -63,44 +65,39 @@ Both contain the same verified application build, model and Bible corpus.
   Contemporary Bible and Biblica Hausa Open Bible (CC BY-SA 4.0).
 - Fonts, backgrounds, themes, icons and the complete third-party notices.
 
-## Known limitation in this build
+## Known limitation in this release
 
-**Semantic (paraphrase) retrieval is not included.** Precomputed semantic
-retrieval resources are not part of this build. Retrieval works through spoken
-and typed references, exact-quotation matching and full-text search; a
-paraphrase that shares no words with the verse will not be found. VSL reports
-the semantic path as `resources-missing` rather than returning an unrelated
-verse. This is recorded in the release notes.
+**Semantic retrieval has a similarity floor.** A paraphrase whose best match
+falls below the internal 0.6 cosine threshold returns *no* semantic result rather
+than an unrelated verse; the engine then falls back to spoken and typed
+references, exact-quotation matching and full-text search. A wrong verse on
+screen is worse than no verse, so this is deliberate.
 
+Live microphone capture, NDI delivery to OBS and HDMI output were exercised on
+this build on one machine, but not across a range of hardware.
 ---
 
 ## Release status
 
-Public download is **pending** these conditions:
+**Version 1.0.0 is published.** Both artifacts are attached to the
+[release](https://github.com/basster20/verse-listener-releases/releases/tag/v1.0.0).
 
-1. **End-user licence.** The EULA is drafted but not legally reviewed. A binary
-   cannot be offered publicly until users have terms they can accept.
-2. **KJV in the United Kingdom.** The complete King James Version is public
-   domain in the US but subject to Crown rights in the UK. UK distribution of
-   the complete text needs Cambridge University Press permission, so the release
-   carries a territorial restriction notice.
-3. **NDI SDK terms.** The NDI runtime is redistributable with conditions
-   (EULA flow-down, current SDK, trademark statement); those notices are
-   bundled, and the release checklist confirms the SDK is current.
-4. **Ownership attestation.** The owner's sole-authorship attestation for all
-   components is being recorded.
+Conditions carried with this release:
 
-None of these is a technical defect in the build. They are permissions and
-paperwork that must be complete before a public binary exists.
-
-The repository's [Releases page](https://github.com/basster20/verse-listener-releases/releases)
-is currently **empty**: no release, tag or asset has been created, so nothing is
-being withheld silently. When the conditions above are cleared it will carry
-`VSL-Setup-<version>-x64.exe`, `VSL-Portable-<version>-x64.zip` and
-`CHECKSUMS.sha256`, and the download button above will link directly to the
-installer.
-
----
+1. **KJV territorial restriction.** The complete King James Version is public
+   domain in the United States but subject to Crown rights in the United
+   Kingdom. The package carries that restriction notice; do not distribute the
+   complete KJV text in the UK without permission from Cambridge University
+   Press. The Yoruba, Igbo, Hausa and ASV editions are unaffected.
+2. **NDI SDK terms.** The NDI runtime is redistributed under its own licence.
+   The required notices and the trademark statement are bundled inside the
+   application.
+3. **Third-party notices.** Full licence texts for Qt/PySide6, NVIDIA Nemotron,
+   NeMo-Speech.cpp, NDI and EmbeddingGemma, plus the font licences, ship inside
+   the application under `resources\licenses\` and are reproduced in
+   [NOTICES.md](NOTICES.md).
+4. **No end-user licence agreement is presented.** VSL 1.0.0 ships without a
+   EULA; installing and using it is at your discretion under the notices above.
 
 ## Verifying a download
 

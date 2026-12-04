@@ -1,17 +1,16 @@
 # Installing and running VSL
 
-> **No VSL download is available yet.** No release has been published, so there
-> is nothing to install today. This guide describes how the release is installed
-> once one is approved; see the [download page](README.md#release-status) for the
-> current status and the outstanding conditions.
+> **VSL 1.0.0 is available.** Download it from the
+> [release](https://github.com/basster20/verse-listener-releases/releases/tag/v1.0.0). The installer is `VSL-Setup-1.0.0-x64.exe`
+> (1,073,614,620 bytes, SHA-256 `913e3044766f8b8f02ae2e00f32fc29bf98a87ae405f9891ce401b2f106a18a9`); the portable archive is
+> `VSL-Portable-1.0.0-x64.zip` (1,208,330,339 bytes, SHA-256 `6be94e2520df689c194cfce2744957716a2f010f1715eb9b5c5b018bfb61a58d`).
 
 VSL needs no Python, no Git and no development tools. Everything it requires is
 inside the installer or the portable archive.
 
 ## Option 1 — Installer (recommended)
 
-1. Download `VSL-Setup-<version>-x64.exe` from the release (available once one
-   is published).
+1. Download [`VSL-Setup-1.0.0-x64.exe`](https://github.com/basster20/verse-listener-releases/releases/download/v1.0.0/VSL-Setup-1.0.0-x64.exe).
 2. Verify its SHA-256 against `CHECKSUMS.sha256`.
 3. Run it. It installs **per user** into
    `%LOCALAPPDATA%\Programs\VSL` and needs no administrator rights. Installing
@@ -33,7 +32,7 @@ yourself if you want a clean slate.
 
 ## Option 2 — Portable
 
-1. Download `VSL-Portable-<version>-x64.zip`.
+1. Download [`VSL-Portable-1.0.0-x64.zip`](https://github.com/basster20/verse-listener-releases/releases/download/v1.0.0/VSL-Portable-1.0.0-x64.zip).
 2. Extract the **whole** archive to a folder you can write to. A path with
    spaces is fine; do not run from inside the ZIP.
 3. Run `VSL.exe`.
