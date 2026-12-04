@@ -1,11 +1,17 @@
 # Installing and running VSL
 
+> **No VSL download is available yet.** No release has been published, so there
+> is nothing to install today. This guide describes how the release is installed
+> once one is approved; see the [download page](README.md#release-status) for the
+> current status and the outstanding conditions.
+
 VSL needs no Python, no Git and no development tools. Everything it requires is
 inside the installer or the portable archive.
 
 ## Option 1 — Installer (recommended)
 
-1. Download `VSL-Setup-<version>-x64.exe`.
+1. Download `VSL-Setup-<version>-x64.exe` from the release (available once one
+   is published).
 2. Verify its SHA-256 against `CHECKSUMS.sha256`.
 3. Run it. It installs **per user** into
    `%LOCALAPPDATA%\Programs\VSL` and needs no administrator rights. Installing

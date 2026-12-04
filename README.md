@@ -12,14 +12,19 @@ publishes approved Windows binaries, checksums and documentation.
 
 ## Download VSL for Windows
 
-> **Status: build ready, public release not yet published.**
->
-> The Windows build has been produced and verified on Windows 11 x64. The binary
-> is **not** published here yet because the remaining distribution conditions
-> below have not been signed off. No download is currently available, and this
-> page will not link to an artifact until it is genuinely downloadable.
+<p align="center">
+  <strong>Download not yet available</strong><br>
+  <sub>No Windows build has been published. Nothing on this page downloads VSL.</sub>
+</p>
 
-[**Download VSL for Windows**](https://github.com/basster20/verse-listener-releases/releases) — *not yet available; see [Release status](#release-status).*
+| | |
+|---|---|
+| **Build status** | **Ready.** Version **1.0.0** was built and verified on Windows 11 x64 — the installer installed, launched and uninstalled cleanly, and the portable archive extracted to a path with spaces and launched. |
+| **Public distribution status** | **Not approved.** The conditions in [Release status](#release-status) are unresolved, so no binary is offered here. |
+
+The button that will appear here is deliberately **inactive**. There is no
+installer asset to link to, and this page will not link to one until it is
+genuinely downloadable without authentication.
 
 When the release is published it will consist of exactly two artifacts:
 
@@ -87,6 +92,13 @@ Public download is **pending** these conditions:
 
 None of these is a technical defect in the build. They are permissions and
 paperwork that must be complete before a public binary exists.
+
+The repository's [Releases page](https://github.com/basster20/verse-listener-releases/releases)
+is currently **empty**: no release, tag or asset has been created, so nothing is
+being withheld silently. When the conditions above are cleared it will carry
+`VSL-Setup-<version>-x64.exe`, `VSL-Portable-<version>-x64.zip` and
+`CHECKSUMS.sha256`, and the download button above will link directly to the
+installer.
 
 ---
 

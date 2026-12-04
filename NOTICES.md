@@ -139,14 +139,33 @@ in the release notes and the installer notice.
 
 ## Fonts
 
-- **Inter** — copyright (c) 2016 The Inter Project Authors
-  (<https://github.com/rsms/inter>), SIL Open Font License 1.1.
-- **Figtree** — copyright (c) 2022 The Figtree Project Authors
-  (<https://github.com/erikdkennedy/figtree>), SIL Open Font License 1.1.
+**Inter** — Copyright (c) 2016 The Inter Project Authors
+(<https://github.com/rsms/inter>). Licensed under the SIL Open Font License 1.1.
+Licence text: `resources/licenses/fonts/OFL-1.1.txt`. Shipped as
+`assets/fonts/InterVariable.ttf` (Inter 4.001).
 
-Both are licensed under the **SIL Open Font License 1.1**; the licence text is
-`resources/licenses/fonts/OFL-1.1.txt` and both copyright lines are recorded
-in `resources/licenses/fonts/COPYRIGHT.txt`.
+**Figtree** — Copyright 2022 The Figtree Project Authors
+(<https://github.com/erikdkennedy/figtree>). Licensed under the SIL Open Font
+License 1.1. Licence text: `resources/licenses/fonts/Figtree-OFL.txt`, the
+upstream `OFL.txt` published with the font, which carries the Figtree copyright
+statement that condition 2 of the licence requires to accompany the font. The
+statement is reproduced exactly as the copyright holder wrote it, without an
+added "(c)". Shipped as `assets/fonts/Figtree-Variable.ttf` and
+`assets/fonts/Figtree-Variable-Italic.ttf` (Version 2.002, wght 300–900), both
+byte-identical to the Google Fonts release of the font.
+
+Each font keeps its own OFL file because the licence requires the copyright
+notice and the licence to accompany each copy of that Font Software; a single
+shared file would carry only one of the two copyright statements.
+
+Both fonts are bundled **inside the VSL application only**, to render the
+operator interface and the presentation canvas. They are not distributed as
+standalone font files, not offered for separate download and not sold
+separately, as OFL condition 1 requires. Neither font file has been modified,
+subset, renamed or re-versioned by VSL.
+
+`resources/licenses/fonts/COPYRIGHT.txt` records both copyright statements and
+names the licence file for each font.
 
 ## Python and libraries
 

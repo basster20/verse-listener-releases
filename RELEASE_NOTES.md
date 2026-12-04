@@ -8,10 +8,27 @@ section of the [download page](README.md).
 | Application version | **1.0.0** |
 | Platform | Windows 11 x64 (Windows 10 1903+ expected; only Windows 11 tested) |
 | Build date | 2026-12-04 |
-| Source revision | `5ebe3a5` (private repository `basster20/verse-listener`, branch `main`) |
-| Installer | `VSL-Setup-1.0.0-x64.exe` — 825,867,450 B |
-| Portable | `VSL-Portable-1.0.0-x64.zip` — 951,233,059 B |
-| Bundle | 1,381.5 MiB / 3,322 files; installed 1.4 GB / 3,324 files |
+| Source revision | `cfb5093` (private repository `basster20/verse-listener`, branch `main`) |
+| Installer | `VSL-Setup-1.0.0-x64.exe` — 825,873,419 B |
+| Portable | `VSL-Portable-1.0.0-x64.zip` — 951,235,440 B |
+| Bundle | 1,381.6 MiB / 3,323 files (the installer adds the uninstaller) |
+
+## Changes since the previous build
+
+This build differs from the N-1.13.5 build only in third-party notices:
+
+- **Figtree** now ships its own licence file,
+  `resources/licenses/fonts/Figtree-OFL.txt` — the official Google Fonts
+  `OFL.txt` published with the font — and its copyright statement reads exactly
+  `Copyright 2022 The Figtree Project Authors`, without the `(c)` the earlier
+  notice had added.
+- The Inter notice and `resources/licenses/fonts/OFL-1.1.txt` are **unchanged**.
+- **No application code, speech model, Bible corpus or configuration changed.**
+  The model hash (`d9a01898…`) and all five corpus checksums are identical to the
+  previous build, which is what makes the artifact-hash change attributable to
+  the notices alone.
+
+Both Figtree files remain byte-identical to the Google Fonts release.
 
 ## Build configuration
 
