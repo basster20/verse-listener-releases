@@ -16,13 +16,13 @@ publishes approved Windows binaries, checksums and documentation.
   <a href="https://github.com/basster20/verse-listener-releases/releases/download/v1.0.0/VSL-Setup-1.0.0-x64.exe">
     <strong>Download VSL 1.0.0 for Windows (64-bit installer)</strong>
   </a><br>
-  <sub>Windows 11 x64 &middot; 1,073,614,620 bytes &middot; SHA-256 <code>913e3044&hellip;18a9</code></sub>
+  <sub>Windows 11 x64 &middot; 1,073,616,229 bytes &middot; SHA-256 <code>5c7cf8c0&hellip;3599</code></sub>
 </p>
 
 | | |
 |---|---|
 | Version | **1.0.0** |
-| Installer | [`VSL-Setup-1.0.0-x64.exe`](https://github.com/basster20/verse-listener-releases/releases/download/v1.0.0/VSL-Setup-1.0.0-x64.exe) — 1,073,614,620 bytes |
+| Installer | [`VSL-Setup-1.0.0-x64.exe`](https://github.com/basster20/verse-listener-releases/releases/download/v1.0.0/VSL-Setup-1.0.0-x64.exe) — 1,073,616,229 bytes |
 | Portable (alternative) | [`VSL-Portable-1.0.0-x64.zip`](https://github.com/basster20/verse-listener-releases/releases/download/v1.0.0/VSL-Portable-1.0.0-x64.zip) — 1,208,330,339 bytes |
 | SHA-256 checksums | [`CHECKSUMS.sha256`](CHECKSUMS.sha256) |
 | Release notes | [`RELEASE_NOTES.md`](RELEASE_NOTES.md) |

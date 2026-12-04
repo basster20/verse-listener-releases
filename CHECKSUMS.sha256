@@ -1,13 +1,15 @@
 # VSL 1.0.0 - Windows x64 - built 2026-12-04
 #
 # Status: PUBLISHED. These are the hashes of the two published artifacts.
+# The installer was rebuilt on 2026-12-04 with a scoped uninstall process
+# check; the application payload inside it is unchanged.
 #
 # Verify on Windows:
 #   Get-FileHash .\VSL-Setup-1.0.0-x64.exe -Algorithm SHA256
 # Verify on Linux/macOS:
 #   sha256sum -c CHECKSUMS.sha256
 
-913e3044766f8b8f02ae2e00f32fc29bf98a87ae405f9891ce401b2f106a18a9  VSL-Setup-1.0.0-x64.exe
+5c7cf8c0eb60fcc3e7446881fab836858e2c4aef39d196aa5d6cc3e8ab835599  VSL-Setup-1.0.0-x64.exe
 6be94e2520df689c194cfce2744957716a2f010f1715eb9b5c5b018bfb61a58d  VSL-Portable-1.0.0-x64.zip
 
 # Component checksums (identical in both artifacts)

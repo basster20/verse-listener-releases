@@ -6,7 +6,7 @@
 | Platform | Windows 11 x64 (Windows 10 1903+ expected; only Windows 11 tested) |
 | Build date | 2026-12-04 |
 | Source revision | `b9bd888e51d9e5e72499fd41118b5fb1b9c150f1` (private repository, branch `main`) |
-| Installer | `VSL-Setup-1.0.0-x64.exe` — 1,073,614,620 B |
+| Installer | `VSL-Setup-1.0.0-x64.exe` — 1,073,616,229 B |
 | Portable | `VSL-Portable-1.0.0-x64.zip` — 1,208,330,339 B |
 | Bundle | 1684.2 MiB / 3,338 files |
 
@@ -26,6 +26,25 @@ The same query returns the corresponding Yoruba and Igbo verses through VSL's
 one-to-one verse mapping — the vector space is shared, the display text follows
 the selected translation. Everything runs locally: no network access, and no
 dependency on any other application's installation.
+
+## Installer correction (2026-12-04)
+
+The installer attached to this release was rebuilt so that uninstalling while
+VSL is still running completes cleanly. The previous uninstaller removed most
+of the payload but left the files Windows had locked open — about 200 files,
+`VSL.exe` among them — and scheduled no cleanup for them, so they stayed on
+disk permanently.
+
+The uninstaller now closes only the processes that belong to the installation
+being removed, identified by their installed executable path: the application
+and the bundled NeMo speech runtime. It asks them to close first, waits for a
+clean shutdown, and force-terminates only what is still running. A portable
+copy of VSL, or a second installation running from another directory, is left
+untouched. If a process cannot be terminated, the uninstall is aborted with a
+non-zero exit code instead of leaving files behind.
+
+The application payload is unchanged; only the installer differs. The portable
+ZIP is unaffected and keeps its checksum.
 
 ## Semantic resource pack
 
