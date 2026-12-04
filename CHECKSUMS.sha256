@@ -7,7 +7,7 @@
 #
 # The two artifact hashes changed on 2026-12-04 in a notices-only rebuild: the
 # Figtree typeface was given its own OFL file and its exact upstream copyright
-# statement (N-1.13.6). No application code, speech model, corpus or
+# statement. No application code, speech model, corpus or
 # configuration changed, and the component checksums below are identical to the
 # previous build - which is what makes the cause of the difference verifiable
 # rather than merely asserted.

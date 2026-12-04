@@ -15,7 +15,7 @@ section of the [download page](README.md).
 
 ## Changes since the previous build
 
-This build differs from the N-1.13.5 build only in third-party notices:
+This build differs from the previous build only in third-party notices:
 
 - **Figtree** now ships its own licence file,
   `resources/licenses/fonts/Figtree-OFL.txt` — the official Google Fonts
