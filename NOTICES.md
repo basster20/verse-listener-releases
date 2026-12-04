@@ -73,6 +73,34 @@ NVIDIA Open Model License.
 The Apache-2.0 licence permits redistribution of the unmodified binaries
 provided this notice, the licence text and any upstream NOTICE are retained.
 
+## EmbeddingGemma semantic model (Gemma Terms of Use)
+
+VSL's offline semantic retrieval uses the `google/embeddinggemma-300m` text
+embedding model, converted to ONNX (`onnx/model_q4.onnx` and
+`onnx/model_q4.onnx_data`) by `onnx-community/embeddinggemma-300m-ONNX`.
+
+> Gemma is provided under and subject to the Gemma Terms of Use found at
+> <https://ai.google.dev/gemma/terms>
+
+The model is distributed under the **Gemma Terms of Use**, together with the
+**Gemma Prohibited Use Policy**
+(<https://ai.google.dev/gemma/prohibited_use_policy>). Section 3.1 of the terms
+requires that recipients receive a copy of the agreement, that its use
+restrictions are passed on to them, and that a NOTICE file carries the sentence
+above. All three travel with this application, installed under
+`resources/licenses/gemma/` as `NOTICE.txt`, `Gemma-Terms-of-Use.txt` and
+`Gemma-Prohibited-Use-Policy.txt`.
+
+VSL redistributes the model weights as published and has not modified them, so
+no modified-file notice is required. EmbeddingGemma runs entirely on the local
+machine; no verse text or operator query is transmitted. EmbeddingGemma and
+Gemma are trademarks of Google LLC.
+
+The semantic resource pack ships the quantised model, its tokenizer, a
+31,078 × 768 float32 verse-vector matrix, and a verse map. The map contains
+verse identifiers and row order only — it carries **no Bible text of any
+copyrighted translation**.
+
 ## NDI
 
 NDI output uses the `ndi-python` 6.3.2.6 binding (MIT, copyright respective
