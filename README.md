@@ -16,21 +16,21 @@ publishes approved Windows binaries, checksums and documentation.
   <a href="https://github.com/basster20/verse-listener-releases/releases/download/v1.0.1/VSL-Setup-1.0.1-x64.exe">
     <strong>Download VSL 1.0.1 for Windows (64-bit installer)</strong>
   </a><br>
-  <sub>Windows 11 x64 &middot; 1,073,642,978 bytes &middot; SHA-256 <code>7f898594&hellip;5b515d</code></sub>
+  <sub>Windows 11 x64 &middot; 1,077,206,078 bytes &middot; SHA-256 <code>5606e699&hellip;cd7120</code></sub>
 </p>
 
 | | |
 |---|---|
 | Version | **1.0.1** |
-| Installer | [`VSL-Setup-1.0.1-x64.exe`](https://github.com/basster20/verse-listener-releases/releases/download/v1.0.1/VSL-Setup-1.0.1-x64.exe) — 1,073,642,978 bytes |
-| Portable (alternative) | [`VSL-Portable-1.0.1-x64.zip`](https://github.com/basster20/verse-listener-releases/releases/download/v1.0.1/VSL-Portable-1.0.1-x64.zip) — 1,208,332,366 bytes |
+| Installer | [`VSL-Setup-1.0.1-x64.exe`](https://github.com/basster20/verse-listener-releases/releases/download/v1.0.1/VSL-Setup-1.0.1-x64.exe) — 1,077,206,078 bytes |
+| Portable (alternative) | [`VSL-Portable-1.0.1-x64.zip`](https://github.com/basster20/verse-listener-releases/releases/download/v1.0.1/VSL-Portable-1.0.1-x64.zip) — 1,215,195,887 bytes |
 | SHA-256 checksums | [`CHECKSUMS.sha256`](CHECKSUMS.sha256) |
 | Release notes | [`RELEASE_NOTES.md`](RELEASE_NOTES.md) |
 | Installation | [`INSTALL.md`](INSTALL.md) |
 
 Both archives contain the same application build, the Nemotron speech model, the
-Bible corpus **and the offline semantic retrieval pack**. No Python, no Git and
-no network connection are required.
+eight Bible editions, the full notice set **and the offline semantic retrieval
+pack**. No Python, no Git and no network connection are required.
 
 | Artifact | Purpose |
 |---|---|
@@ -63,9 +63,14 @@ The previous release, VSL 1.0.0, remains available at
 - **Nemotron Speech Streaming English 0.6B (Q8_0)** — the production speech
   recognition model, about 700 MB, loaded from disk and never re-downloaded.
 - **NeMo-Speech.cpp 0.3.0** — the local inference server.
-- **Bible corpus**: King James Version and American Standard Version (public
-  domain), plus the Biblica Open Yoruba Contemporary Bible, Biblica Igbo
-  Contemporary Bible and Biblica Hausa Open Bible (CC BY-SA 4.0).
+- **Bible corpus**: eight editions ship in both artifacts — King James Version
+  and American Standard Version (public domain), the Biblica Open Yoruba
+  Contemporary Bible, Biblica Igbo Contemporary Bible and Biblica Hausa Open
+  Bible (CC BY-SA 4.0), and the English Standard Version, New American
+  Standard Bible, New International Version, New King James Version and New
+  Living Translation, distributed under the publisher authorization recorded
+  in the source repository. Every edition keeps its copyright line; the
+  notices ship in `assets/bible/rights/` and `NOTICES.md`.
 - Fonts, backgrounds, themes, icons and the complete third-party notices.
 
 ## Known limitation in this release
@@ -93,7 +98,7 @@ Conditions carried with this release:
    domain in the United States but subject to Crown rights in the United
    Kingdom. The package carries that restriction notice; do not distribute the
    complete KJV text in the UK without permission from Cambridge University
-   Press. The Yoruba, Igbo, Hausa and ASV editions are unaffected.
+   Press. The other seven bundled editions are unaffected.
 2. **NDI SDK terms.** The NDI runtime is redistributed under its own licence.
    The required notices and the trademark statement are bundled inside the
    application.

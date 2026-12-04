@@ -2,8 +2,8 @@
 
 > **VSL 1.0.1 is available.** Download it from the
 > [release](https://github.com/basster20/verse-listener-releases/releases/tag/v1.0.1). The installer is `VSL-Setup-1.0.1-x64.exe`
-> (1,073,642,978 bytes, SHA-256 `7f898594322800f0e931c886dc82330f3ad97deb9c046edeb3c01d2da65b515d`); the portable archive is
-> `VSL-Portable-1.0.1-x64.zip` (1,208,332,366 bytes, SHA-256 `fecdd1c042c1fe46c9773ed82c10a9ad973164fc2086f9f6376272d004fb1d34`).
+> (1,077,206,078 bytes, SHA-256 `5606e699212737db8f42a4ca24165b203ea53bf3e35d450e7267b3ed04cd7120`); the portable archive is
+> `VSL-Portable-1.0.1-x64.zip` (1,215,195,887 bytes, SHA-256 `9f852f99f4f3f50a6935caa0302bdd2f5b903ef3371beaaff98c5ca8de4aba03`).
 
 VSL needs no Python, no Git and no development tools. Everything it requires is
 inside the installer or the portable archive.
