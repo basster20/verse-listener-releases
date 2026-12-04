@@ -1,0 +1,26 @@
+# VSL 1.0.0 - Windows x64 - built 2026-12-04
+#
+# Status: BUILT AND VERIFIED, NOT YET PUBLISHED.
+# These hashes describe the artifacts produced by the N-1.13.5 build. They are
+# recorded here so a build can be verified whenever it is published. See the
+# release status section of README.md before expecting a download.
+#
+# Verify on Windows:
+#   Get-FileHash .\VSL-Setup-1.0.0-x64.exe -Algorithm SHA256
+# Verify on Linux/macOS:
+#   sha256sum -c CHECKSUMS.sha256
+
+8c00f854879f39b0da979898504b09bb3c8a3cf4a55ed91b81c29025a7cf45f2  VSL-Setup-1.0.0-x64.exe
+a97202fd431f09a00f0314e648a4a886e98bb4b70e7750bcbe7a76bef65ebf3e  VSL-Portable-1.0.0-x64.zip
+
+# Component checksums (identical in both artifacts)
+
+# Speech model: models/nvidia/nemotron-speech-streaming-en-0.6b/ebe59e5a817142986528bbbee5dba8db7b38ed50/nemotron-speech-streaming-en-0.6b.q8_0.gguf
+d9a01898d2a611c8764e23a1c2f45e70bbd5a425dc4de93692ac951dd603812d  nemotron-speech-streaming-en-0.6b.q8_0.gguf
+
+# Bible corpora (assets/bible/SHA256SUMS)
+13890322a3ec4162b271f976478612b2e5e5f60f9e02127ac81566ff046055d9  kjv.json
+07c406e4f5a442b62c6a7367934d7203e1d297f45b5885a18d7224004247c2bc  asv.json
+01d7c2bf2c2438852bb0696c910982ccc3ac6325bf318eeb6b843b68849f953c  yoruba.json
+fdf1c54feed2226d748b2784fe83f703e97bca5608e10aedc378b38c747caf07  igbo.json
+510a3b7cc0a502f25dde0a0d09600988615e43e5acb4cf9ced41ec8ff3bbfdaf  hausa.json
