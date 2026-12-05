@@ -13,17 +13,17 @@ publishes approved Windows binaries, checksums and documentation.
 ## Download VSL for Windows
 
 <p align="center">
-  <a href="https://github.com/basster20/verse-listener-releases/releases/download/v1.0.1/VSL-Setup-1.0.1-x64.exe">
-    <strong>Download VSL 1.0.1 for Windows (64-bit installer)</strong>
+  <a href="https://github.com/basster20/verse-listener-releases/releases/download/v1.0.2/VSL-Setup-1.0.2-x64.exe">
+    <strong>Download VSL 1.0.2 for Windows (64-bit installer)</strong>
   </a><br>
-  <sub>Windows 11 x64 &middot; 1,077,206,078 bytes &middot; SHA-256 <code>5606e699&hellip;cd7120</code></sub>
+  <sub>Windows 11 x64 &middot; 1,077,157,336 bytes &middot; SHA-256 <code>6bfc2cc6&hellip;be4b6d</code></sub>
 </p>
 
 | | |
 |---|---|
-| Version | **1.0.1** |
-| Installer | [`VSL-Setup-1.0.1-x64.exe`](https://github.com/basster20/verse-listener-releases/releases/download/v1.0.1/VSL-Setup-1.0.1-x64.exe) — 1,077,206,078 bytes |
-| Portable (alternative) | [`VSL-Portable-1.0.1-x64.zip`](https://github.com/basster20/verse-listener-releases/releases/download/v1.0.1/VSL-Portable-1.0.1-x64.zip) — 1,215,195,887 bytes |
+| Version | **1.0.2** |
+| Installer | [`VSL-Setup-1.0.2-x64.exe`](https://github.com/basster20/verse-listener-releases/releases/download/v1.0.2/VSL-Setup-1.0.2-x64.exe) — 1,077,157,336 bytes |
+| Portable (alternative) | [`VSL-Portable-1.0.2-x64.zip`](https://github.com/basster20/verse-listener-releases/releases/download/v1.0.2/VSL-Portable-1.0.2-x64.zip) — 1,215,201,225 bytes |
 | SHA-256 checksums | [`CHECKSUMS.sha256`](CHECKSUMS.sha256) |
 | Release notes | [`RELEASE_NOTES.md`](RELEASE_NOTES.md) |
 | Installation | [`INSTALL.md`](INSTALL.md) |
@@ -34,11 +34,11 @@ pack**. No Python, no Git and no network connection are required.
 
 | Artifact | Purpose |
 |---|---|
-| `VSL-Setup-1.0.1-x64.exe` | Recommended. Per-user installer, Start Menu shortcut, optional desktop shortcut, normal uninstall. No administrator rights required. |
-| `VSL-Portable-1.0.1-x64.zip` | Extract and run. No installation, no registry use beyond user settings. |
+| `VSL-Setup-1.0.2-x64.exe` | Recommended. Per-user installer, Start Menu shortcut, optional desktop shortcut, normal uninstall. No administrator rights required. |
+| `VSL-Portable-1.0.2-x64.zip` | Extract and run. No installation, no registry use beyond user settings. |
 
-The previous release, VSL 1.0.0, remains available at
-[`v1.0.0`](https://github.com/basster20/verse-listener-releases/releases/tag/v1.0.0).
+The previous release, VSL 1.0.1, remains available at
+[`v1.0.1`](https://github.com/basster20/verse-listener-releases/releases/tag/v1.0.1).
 
 ---
 
@@ -71,6 +71,9 @@ The previous release, VSL 1.0.0, remains available at
   Living Translation, distributed under the publisher authorization recorded
   in the source repository. Every edition keeps its copyright line; the
   notices ship in `assets/bible/rights/` and `NOTICES.md`.
+- **Voice-controlled translation switching** across the eight voice-selectable
+  editions (KJV, NKJV, NIV, NLT, ESV, NASB, Yoruba and Igbo), including
+  combined commands such as "switch to Yoruba and open John 3:16".
 - Fonts, backgrounds, themes, icons and the complete third-party notices.
 
 ## Known limitation in this release
@@ -87,8 +90,8 @@ this build on one machine, but not across a range of hardware.
 
 ## Release status
 
-**Version 1.0.1 is published.** Both artifacts are attached to the
-[release](https://github.com/basster20/verse-listener-releases/releases/tag/v1.0.1).
+**Version 1.0.2 is published.** Both artifacts are attached to the
+[release](https://github.com/basster20/verse-listener-releases/releases/tag/v1.0.2).
 V1.0.0 remains available at
 [`v1.0.0`](https://github.com/basster20/verse-listener-releases/releases/tag/v1.0.0).
 
@@ -106,7 +109,7 @@ Conditions carried with this release:
    NeMo-Speech.cpp, NDI and EmbeddingGemma, plus the font licences, ship inside
    the application under `resources\licenses\` and are reproduced in
    [NOTICES.md](NOTICES.md).
-4. **No end-user licence agreement is presented.** VSL 1.0.1 ships without a
+4. **No end-user licence agreement is presented.** VSL 1.0.2 ships without a
    EULA; installing and using it is at your discretion under the notices above.
 
 ## Verifying a download
@@ -115,7 +118,7 @@ Every published artifact is accompanied by a SHA-256 checksum in
 [`CHECKSUMS.sha256`](CHECKSUMS.sha256). Verify before running:
 
 ```powershell
-Get-FileHash .\VSL-Setup-1.0.1-x64.exe -Algorithm SHA256
+Get-FileHash .\VSL-Setup-1.0.2-x64.exe -Algorithm SHA256
 ```
 
 The model file inside the bundle is separately checksummed
