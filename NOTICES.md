@@ -1,35 +1,35 @@
-# VSL third-party notices
+# LVX third-party notices
 
-VSL bundles the components below. Full licence texts are installed under
-`resources/licenses/` and are also kept in this source repository. This notice
-must accompany every VSL installer and installed copy.
+LVX bundles the components below. Full licence texts are installed under
+`resources/licenses/` and are also kept in this repository. This notice
+must accompany every LVX installer and installed copy.
 
 ## Qt / PySide6
 
-VSL uses PySide6 6.12.0 and the Qt 6 libraries it provides, under the
+LVX uses PySide6 6.12.0 and the Qt 6 libraries it provides, under the
 **GNU Lesser General Public License, version 3 (LGPLv3)**. Qt and PySide6 are
-copyright The Qt Company Ltd. and contributors. VSL links to the Qt shared
+copyright The Qt Company Ltd. and contributors. LVX links to the Qt shared
 libraries dynamically; the unmodified Qt/PySide6 libraries are replaceable in
 the installed directory, and the corresponding source is available from
 <https://download.qt.io/official_releases/QtForPython/> and
 <https://code.qt.io/>. Licence text: `resources/licenses/qt/LGPL-3.0.txt`.
-VSL does not statically link Qt and does not modify Qt or PySide6.
+LVX does not statically link Qt and does not modify Qt or PySide6.
 
 ### LGPL written offer and relinking
 
-VSL distributes the Qt and PySide6 shared libraries as unmodified DLLs in the
+LVX distributes the Qt and PySide6 shared libraries as unmodified DLLs in the
 installed directory (`PySide6/`, `shiboken6/`, and the Qt plugins). They are
-loaded at run time, not linked into `VSL.exe`.
+loaded at run time, not linked into `LVX.exe`.
 
 To exercise the LGPLv3 right to modify and relink:
 
-1. Install VSL to a writable directory (the default per-user install is
+1. Install LVX to a writable directory (the default per-user install is
    writable by the installing user).
 2. Replace the relevant `.dll` under `PySide6/` or `shiboken6/` with your own
    build of the same Qt/PySide6 version (6.12.0), keeping the file name.
-3. Start `VSL.exe`. No recompilation of VSL is required.
+3. Start `LVX.exe`. No recompilation of LVX is required.
 
-If a VSL build ever statically links Qt or modifies a Qt/PySide6 library, the
+If an LVX build ever statically links Qt or modifies a Qt/PySide6 library, the
 corresponding complete source for the modified library will be made available
 on written request to the copyright holder, valid for three years from the
 date of distribution. Qt 6 source for version 6.12.0 is also publicly available
@@ -53,7 +53,7 @@ both are installed at `resources/licenses/nvidia/` (`NVIDIA-Open-Model-License.p
 and `NOTICE.txt`). NVIDIA and Nemotron are trademarks of NVIDIA Corporation.
 Model outputs are not claimed by NVIDIA.
 
-The model weights are a separate, clearly identified component: a VSL
+The model weights are a separate, clearly identified component: an LVX
 application update and a model update are versioned and checksummed
 independently (see `resources/model-runtime-manifest.json`).
 
@@ -75,7 +75,7 @@ provided this notice, the licence text and any upstream NOTICE are retained.
 
 ## EmbeddingGemma semantic model (Gemma Terms of Use)
 
-VSL's offline semantic retrieval uses the `google/embeddinggemma-300m` text
+LVX's offline semantic retrieval uses the `google/embeddinggemma-300m` text
 embedding model, converted to ONNX (`onnx/model_q4.onnx` and
 `onnx/model_q4.onnx_data`) by `onnx-community/embeddinggemma-300m-ONNX`.
 
@@ -91,7 +91,7 @@ above. All three travel with this application, installed under
 `resources/licenses/gemma/` as `NOTICE.txt`, `Gemma-Terms-of-Use.txt` and
 `Gemma-Prohibited-Use-Policy.txt`.
 
-VSL redistributes the model weights as published and has not modified them, so
+LVX redistributes the model weights as published and has not modified them, so
 no modified-file notice is required. EmbeddingGemma runs entirely on the local
 machine; no verse text or operator query is transmitted. EmbeddingGemma and
 Gemma are trademarks of Google LLC.
@@ -112,11 +112,11 @@ the DLL.
 
 **NDI® is a registered trademark of Vizrt NDI AB.**
 
-VSL uses NDI only for local-network video output. No NDI Tools, NDI Advanced
+LVX uses NDI only for local-network video output. No NDI Tools, NDI Advanced
 SDK or other prohibited redistributable is bundled. NDI licensing information:
 <https://docs.ndi.video/all/developing-with-ndi/sdk/licensing>
 
-Conditions that apply to every VSL release that ships the NDI runtime:
+Conditions that apply to every LVX release that ships the NDI runtime:
 
 1. **Flow-down.** This notice, the NDI SDK licence text and the trademark
    statement are presented to the end user during installation and are
@@ -125,10 +125,10 @@ Conditions that apply to every VSL release that ships the NDI runtime:
    based on a current SDK (less than 30 days old if a newer SDK exists). The
    SDK version used to build a release must be re-checked at each release and
    recorded in the release notes.
-3. **No NDI branding claims.** VSL does not claim NDI certification, and does
+3. **No NDI branding claims.** LVX does not claim NDI certification, and does
    not use NDI logos beyond the word mark required for the statement above.
 4. **Codec licensing.** Any H.264/HEVC encoding used with an NDI flow is the
-   distributor's responsibility; VSL itself only produces the NDI stream.
+   distributor's responsibility; LVX itself only produces the NDI stream.
 
 ## Bible translations
 
@@ -148,8 +148,24 @@ pages are retained in `assets/bible/rights/`. `Biblica` is a registered
 trademark of Biblica, Inc. Redistribution of derived Bible data must remain
 CC BY-SA 4.0 and retain attribution. The verse records shipped in
 `assets/bible/{yoruba,igbo,hausa}.json` are a format conversion of the
-upstream CC BY-SA 4.0 text and are offered under the same licence; the VSL
+upstream CC BY-SA 4.0 text and are offered under the same licence; the LVX
 application code that reads them is not.
+
+### Copyrighted English editions
+
+These editions were first bundled in VSL 1.0.1 and are carried in LVX 2.0.0 under the publisher authorization
+recorded in the release notices retained by the distributor. The verse text is
+unmodified; the copyright lines below are retained and shown in the
+application's translation metadata and in `assets/bible/rights/`.
+
+- **English Standard Version (ESV)** — © 2001 Crossway, a publishing ministry
+  of Good News Publishers.
+- **New American Standard Bible (NASB)** — © 1960, 1971, 1977, 1995, 2020 The
+  Lockman Foundation.
+- **New International Version (NIV)** — © 1973, 1978, 1984, 2011 Biblica, Inc.
+- **New King James Version (NKJV)** — © 1982 Thomas Nelson.
+- **New Living Translation (NLT)** — © 1996, 2004, 2015 Tyndale House
+  Foundation.
 
 ### KJV territorial restriction
 
@@ -158,11 +174,11 @@ Cambridge University Press. The standard permission covers liturgical and
 non-commercial quotation of up to 500 verses, no complete book and under 25%
 of the work. A complete KJV corpus exceeds those limits.
 
-VSL therefore distributes the complete KJV corpus on the basis that it is
+LVX therefore distributes the complete KJV corpus on the basis that it is
 public domain in the recipient's jurisdiction. **Recipients in the United
 Kingdom must not use the bundled KJV corpus without written permission from
-Cambridge University Press.** The other bundled translations (ASV, and the
-three CC BY-SA Biblica editions) are unaffected. This restriction is repeated
+Cambridge University Press.** The other bundled translations (ASV, the three CC BY-SA Biblica editions and
+the five copyrighted English editions) are unaffected. This restriction is repeated
 in the release notes and the installer notice.
 
 ## Fonts
@@ -186,18 +202,18 @@ Each font keeps its own OFL file because the licence requires the copyright
 notice and the licence to accompany each copy of that Font Software; a single
 shared file would carry only one of the two copyright statements.
 
-Both fonts are bundled **inside the VSL application only**, to render the
+Both fonts are bundled **inside the LVX application only**, to render the
 operator interface and the presentation canvas. They are not distributed as
 standalone font files, not offered for separate download and not sold
 separately, as OFL condition 1 requires. Neither font file has been modified,
-subset, renamed or re-versioned by VSL.
+subset, renamed or re-versioned by LVX.
 
 `resources/licenses/fonts/COPYRIGHT.txt` records both copyright statements and
 names the licence file for each font.
 
 ## Python and libraries
 
-VSL bundles a CPython 3.13 runtime (Python Software Foundation License) and
+LVX bundles a CPython 3.13 runtime (Python Software Foundation License) and
 these packages under their respective licences: numpy (BSD-3-Clause), scipy
 (BSD-3-Clause), psutil (BSD-3-Clause), sounddevice (MIT, including PortAudio
 under MIT), websockets (BSD-3-Clause), ndi-python (MIT), onnxruntime (MIT),
@@ -216,6 +232,6 @@ files shipped for Python packages.
 ## Local development reference material
 
 A developer workspace may contain third-party application material kept only
-for engineering reference. It is **not** part of VSL, is excluded from the
+for engineering reference. It is **not** part of LVX, is excluded from the
 installer and must not be published or redistributed. Its original ownership,
 notices and provenance are retained where it remains locally.

@@ -1,69 +1,101 @@
-# Installing and running VSL
+# Installing and running LVX 2.0.0
 
-> **VSL 1.0.2 is available.** Download it from the
-> [release](https://github.com/basster20/verse-listener-releases/releases/tag/v1.0.2). The installer is `VSL-Setup-1.0.2-x64.exe`
-> (1,077,157,336 bytes, SHA-256 `6bfc2cc6aba600471d43f0fa468c4f1e60a21ad4411a6804ca98d5d3adbe4b6d`); the portable archive is
-> `VSL-Portable-1.0.2-x64.zip` (1,215,201,225 bytes, SHA-256 `e13525af338af7d4e9210486e72a06ff99d7feadc3206348892f248d0d66c6ed`).
+> **LVX 2.0.0 is the current release.** Download it from the
+> [release page](https://github.com/basster20/verse-listener-releases/releases/tag/v2.0.0).
+> The installer is `LVX-Setup-2.0.0-x64.exe` (1,077,415,749 bytes,
+> SHA-256 `cfbb03baea40985d31ccd99e4161148f218855f0d59512e5dbc7208db873f8d9`); the portable archive is
+> `LVX-Portable-2.0.0-x64.zip` (1,215,395,946 bytes, SHA-256 `99adbc7010480db153fdb3cc1590eb25a7df73a5f05f0bc55e782ee081061080`).
 
-VSL needs no Python, no Git and no development tools. Everything it requires is
+LVX needs no Python, no Git and no development tools. Everything it requires is
 inside the installer or the portable archive.
 
 ## Option 1 — Installer (recommended)
 
-1. Download [`VSL-Setup-1.0.2-x64.exe`](https://github.com/basster20/verse-listener-releases/releases/download/v1.0.2/VSL-Setup-1.0.2-x64.exe).
+1. Download
+   [`LVX-Setup-2.0.0-x64.exe`](https://github.com/basster20/verse-listener-releases/releases/download/v2.0.0/LVX-Setup-2.0.0-x64.exe).
 2. Verify its SHA-256 against `CHECKSUMS.sha256`.
-3. Run it. It installs **per user** into
-   `%LOCALAPPDATA%\Programs\VSL` and needs no administrator rights. Installing
-   for all users is offered if you want it, and will prompt for elevation.
+3. Run it. It installs **per user** into `%LOCALAPPDATA%\Programs\LVX` and needs
+   no administrator rights.
 4. A Start Menu shortcut is created. A desktop shortcut is optional and off by
    default.
-5. Start **VSL** from the Start Menu.
+5. Start **LVX** from the Start Menu.
 
 The installer shows the licence and third-party notices before installing.
+Windows SmartScreen may warn because the build is not code-signed; choose
+**More info → Run anyway** only if the download came from this release page and
+the checksum matches.
+
+### Upgrading from VSL
+
+Close VSL/LVX, then run the LVX 2.0.0 installer. It upgrades the existing
+installation in place and removes the old VSL executable and shortcuts. On the
+first launch LVX copies the old settings folder to `%LOCALAPPDATA%\LVX\LVX`
+once; the old `%LOCALAPPDATA%\VSL\VSL` folder is left in place. Speech-model and
+log folders under `%LOCALAPPDATA%\VSL` remain for compatibility.
+
+A portable copy stored elsewhere is not touched by the installer or uninstaller.
 
 ### Uninstalling
 
-Use *Settings → Apps → Installed apps → VSL → Uninstall*, or the
-**Uninstall VSL** shortcut in the Start Menu.
+Use *Settings → Apps → Installed apps → LVX → Uninstall*, or the
+**Uninstall LVX** shortcut in the Start Menu. Close LVX first. The uninstaller
+closes only processes whose executable is inside this installation.
 
-Your themes, layouts and settings are kept in `%LOCALAPPDATA%\VSL\VSL` and are
+Your themes, layouts and settings are kept in `%LOCALAPPDATA%\LVX\LVX` and are
 **not** removed by uninstall or overwritten by an upgrade. Delete that folder
 yourself if you want a clean slate.
 
 ## Option 2 — Portable
 
-1. Download [`VSL-Portable-1.0.2-x64.zip`](https://github.com/basster20/verse-listener-releases/releases/download/v1.0.2/VSL-Portable-1.0.2-x64.zip).
+1. Download
+   [`LVX-Portable-2.0.0-x64.zip`](https://github.com/basster20/verse-listener-releases/releases/download/v2.0.0/LVX-Portable-2.0.0-x64.zip).
 2. Extract the **whole** archive to a folder you can write to. A path with
    spaces is fine; do not run from inside the ZIP.
-3. Run `VSL.exe`.
+3. Run `LVX.exe`.
 
-No installation, no shortcuts, no registry entries other than the per-user
-settings folder. To remove it, delete the folder.
+No installation, no shortcuts and no registry entries beyond the per-user
+settings location. The portable package contains the same build as the
+installer.
+
+## Verify a download
+
+PowerShell:
+
+```powershell
+Get-FileHash .\LVX-Setup-2.0.0-x64.exe -Algorithm SHA256
+Get-Content .\CHECKSUMS.sha256
+```
+
+Linux/macOS:
+
+```bash
+sha256sum -c CHECKSUMS.sha256
+```
 
 ## First run
 
-1. The application window opens and the bundled Nemotron model is loaded from
-   disk. This takes a few seconds the first time; nothing is downloaded.
-2. Open **Settings → Audio** and choose the microphone or interface channel the
-   preacher uses. Multi-channel interfaces can be pointed at a single channel.
-3. Open **Outputs** and choose exactly one output: **VSL Direct**, **NDI** or
-   **HDMI**, and set the resolution.
-4. Speak a reference — "John chapter three verse sixteen" — or use the Bible
-   browser to navigate manually.
-5. `Alt+L` live, `Alt+B` blackout, `Alt+C` clear.
+1. Wait for the startup screen to close.
+2. Open **Settings → Audio** and choose the microphone and, on a multichannel
+   interface, the production input channel.
+3. Use **Test input** and **Test channels**.
+4. Open **Outputs** and choose NDI, LVX Direct Output or HDMI; set the
+   resolution and target display.
+5. Open the Bible panel, choose a translation and test “John 3:16”.
+6. Read the [README](README.md) for the full operating manual.
 
-## Troubleshooting
+## Requirements
 
-| Symptom | Cause and fix |
-|---|---|
-| "Semantic resources missing" in diagnostics | The semantic pack ships with 1.0.2; if this appears, reinstall. Reference, quotation and full-text retrieval still work. |
-| NDI not listed in Outputs | The NDI runtime is bundled, but NDI needs a receiver on the same network. Check the Outputs panel for the specific reason. |
-| No audio levels | The selected channel is silent or the device is exclusive to another application. Re-check **Settings → Audio**. |
-| Output window on the wrong display | Choose the display in **Outputs**; the operator window and the output window are independent. |
-| Antivirus warning | The installer is not code-signed. Verify the SHA-256 checksum before running. |
-| Very slow first launch | The 700 MB model is being mapped from disk. Subsequent launches are faster. |
+- Windows 11 x64 tested; Windows 10 1903+ expected.
+- 4 GB RAM minimum, 8 GB recommended.
+- About 2.2 GB free disk space.
+- A Windows capture device; an audio interface is recommended for a dedicated
+  preacher channel.
+- A second display or an NDI receiver for presentation output.
+- No internet connection for normal operation.
 
-## Reporting a problem
+## Support
 
-Include the VSL version (shown in Settings → About), your Windows build, the
-output mode in use, and the diagnostics export from **Settings → Diagnostics**.
+Use the [release page](https://github.com/basster20/verse-listener-releases/releases)
+for downloads and known limitations. Inside LVX, **Settings → Send feedback**
+opens a pre-filled GitHub issue when a feedback destination is configured; LVX
+never submits it for you.

@@ -1,25 +1,28 @@
 # Licence
 
-**VSL is proprietary software. Copyright (c) 2026 VSL. All rights reserved.**
+**LVX is proprietary software. Copyright (c) 2026 LVX. All rights reserved.**
 
-The VSL application, its user interface, its QML front end and its source code
-are proprietary and closed-source. The source code is held in a private
-repository and is not distributed here.
+LVX (formerly VSL) is the application, its user interface, its QML front end and
+its source code. They are proprietary and closed-source. The source code is held
+in a private repository and is not distributed here.
 
 No permission is granted to copy, modify, reverse engineer, decompile,
-redistribute, sublicense or sell the VSL application, except as expressly
-permitted by the end-user licence supplied with an authorised VSL release or
+redistribute, sublicense or sell the LVX application, except as expressly
+permitted by an end-user licence supplied with an authorised LVX release or
 agreed in writing with the copyright holder.
+
+Historical releases published under the VSL name remain subject to the same
+terms.
 
 ## This repository
 
 This repository publishes Windows binaries, checksums and documentation only.
-It contains no VSL source code. Nothing here grants any right to the VSL source
+It contains no LVX source code. Nothing here grants any right to the LVX source
 code.
 
 ## Third-party components
 
-The VSL distribution includes third-party components that remain under their own
+The LVX distribution includes third-party components that remain under their own
 licences and are **not** covered by the statement above:
 
 | Component | Licence |
@@ -27,24 +30,19 @@ licences and are **not** covered by the statement above:
 | Qt 6 / PySide6 / shiboken6 | GNU Lesser General Public License v3 |
 | NeMo-Speech.cpp 0.3.0 | Apache License 2.0 |
 | NVIDIA Nemotron Speech Streaming English 0.6B | NVIDIA Open Model License Agreement |
+| EmbeddingGemma semantic encoder | Gemma Terms of Use |
 | NDI runtime (Vizrt NDI AB) | NDI SDK licence |
 | ndi-python | MIT |
-| Python 3.13 runtime | Python Software Foundation License |
-| numpy, scipy, psutil, websockets, protobuf | BSD-3-Clause |
-| onnxruntime, sounddevice | MIT |
-| tokenizers, huggingface_hub, flatbuffers | Apache-2.0 |
-| PyInstaller | GPL-2.0 with the bundled-application exception |
+| NumPy, SciPy, psutil, websockets | BSD-3-Clause |
+| sounddevice / PortAudio | MIT |
+| onnxruntime | MIT |
+| tokenizers | Apache-2.0 |
 | Inter, Figtree fonts | SIL Open Font License 1.1 |
-| KJV, ASV | Public domain (KJV subject to Crown rights in the UK) |
-| Biblica Yoruba, Igbo, Hausa editions | CC BY-SA 4.0 |
+| Bible editions | Public domain, CC BY-SA 4.0, or publisher authorization as stated in the notices |
 
-The complete notices and licence texts are installed with the application under
-`resources\licenses\` and are reproduced in [NOTICES.md](NOTICES.md). Where this
-statement and a third-party licence conflict about a third-party component, the
-third-party licence governs that component.
+NDI® is a registered trademark of Vizrt NDI AB. NVIDIA and Nemotron are
+trademarks of NVIDIA Corporation. `Biblica` is a registered trademark of
+Biblica, Inc.
 
-## End-user licence
-
-An end-user licence agreement is supplied with each authorised release and is
-shown by the installer before installation. The current draft is under legal
-review; a public binary is not offered until it is approved.
+See `NOTICES.md` for the complete notices and the licences installed with the
+application under `resources\licenses\`.

@@ -1,14 +1,14 @@
-# VSL 1.0.2 - Windows x64 - built 2026-12-05
+# LVX 2.0.0 - Windows x64 - built 2026-12-07
 #
 # These are the hashes of the two published artifacts and their components.
 #
 # Verify on Windows:
-#   Get-FileHash .\VSL-Setup-1.0.2-x64.exe -Algorithm SHA256
+#   Get-FileHash .\LVX-Setup-2.0.0-x64.exe -Algorithm SHA256
 # Verify on Linux/macOS:
 #   sha256sum -c CHECKSUMS.sha256
 
-6bfc2cc6aba600471d43f0fa468c4f1e60a21ad4411a6804ca98d5d3adbe4b6d  VSL-Setup-1.0.2-x64.exe
-e13525af338af7d4e9210486e72a06ff99d7feadc3206348892f248d0d66c6ed  VSL-Portable-1.0.2-x64.zip
+cfbb03baea40985d31ccd99e4161148f218855f0d59512e5dbc7208db873f8d9  LVX-Setup-2.0.0-x64.exe
+99adbc7010480db153fdb3cc1590eb25a7df73a5f05f0bc55e782ee081061080  LVX-Portable-2.0.0-x64.zip
 
 # Component checksums (identical in both artifacts)
 
@@ -22,7 +22,7 @@ ad1dfee81a70f7944b9b9d1cc6e48075b832881cf33fab2f2b248be78f3f0043  model_q4.onnx
 0ba94cd31caa033f18063f40fada051164f14adfab303962738c0a410e25480f  verses_mapsorted_f32.bin
 eb7ca835142edef6addb610e083a9acd5496af6525f9ba54a6bbe06e97e70c66  dual_embeddinggemma_map.json
 
-# Bible corpora (assets/bible/SHA256SUMS) - all eight editions as packaged
+# Bible corpora (assets/bible/SHA256SUMS) - all ten bundled editions
 13890322a3ec4162b271f976478612b2e5e5f60f9e02127ac81566ff046055d9  kjv.json
 07c406e4f5a442b62c6a7367934d7203e1d297f45b5885a18d7224004247c2bc  asv.json
 01d7c2bf2c2438852bb0696c910982ccc3ac6325bf318eeb6b843b68849f953c  yoruba.json
@@ -33,3 +33,9 @@ a233c9911edbe30fed27679267599f773c5b22ce52750f2997f4938fbedb50c9  esv.json
 a70557d2163b403c004c834e5f67c3d9529193a1689767eebf276f4866a2d434  niv.json
 38250b269681867022ab6909bad112d0c34c704b5df8e7ee10a4e1e2537d668a  nkjv.json
 55c85ae373c2f36deb725ece27218fe66e314c1bf32de576b56c66f1125c194e  nlt.json
+
+# Historical releases (assets and checksums unchanged)
+6bfc2cc6aba600471d43f0fa468c4f1e60a21ad4411a6804ca98d5d3adbe4b6d  VSL-Setup-1.0.2-x64.exe
+e13525af338af7d4e9210486e72a06ff99d7feadc3206348892f248d0d66c6ed  VSL-Portable-1.0.2-x64.zip
+5606e699212737db8f42a4ca24165b203ea53bf3e35d450e7267b3ed04cd7120  VSL-Setup-1.0.1-x64.exe
+9f852f99f4f3f50a6935caa0302bdd2f5b903ef3371beaaff98c5ca8de4aba03  VSL-Portable-1.0.1-x64.zip
