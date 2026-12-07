@@ -232,6 +232,12 @@ folder manually if you also want to remove themes, layouts and preferences.
 
 The operator window has a top navigation bar and one active workspace.
 
+![LVX Scriptures workspace with John 3:16 live](docs/images/lvx-2.0.0-scriptures.png)
+
+*The Scriptures workspace with John 3:16 live. The top row holds the transcript,
+recent detections, live display and Main Output; the bottom row holds the Bible
+browser, preview and queue.*
+
 ### Navigation bar
 
 | Control | What it does |
@@ -280,6 +286,12 @@ Settings has six pages:
 5. **Help** — keyboard shortcuts and About LVX (version, renderer, modules).
 6. **Send feedback** — bug/feature/general report, optional diagnostics,
    **Open GitHub issue**.
+
+![LVX Settings — Scripture page](docs/images/lvx-2.0.0-settings.png)
+
+*Settings → Scripture. The six-page navigation stays visible while the page
+controls semantic detection, the auto-send threshold, explicit references and
+the active translation.*
 
 ### Slides workspace
 
@@ -597,6 +609,11 @@ does not go on air until it is presented.
 ## 13. Presentation output and NDI
 
 ### Output modes
+
+![LVX Outputs sheet sending NDI](docs/images/lvx-2.0.0-outputs.png)
+
+*The Outputs sheet with NDI sending. One mode is active at a time; the sheet
+shows the canvas resolution, source name and live sender statistics.*
 
 Open **Outputs** and choose exactly one mode:
 
