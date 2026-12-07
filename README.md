@@ -799,6 +799,17 @@ link in the release notes.
 - The interface currently uses the internal package/command name `vsl`; this is
   not user-facing and does not affect operation.
 
+### Previous releases
+
+These releases were originally published under the VSL name. Their tags, dates,
+binaries and checksums are unchanged; only the public presentation now uses LVX.
+
+| Release | Tag | Historical note |
+|---|---|---|
+| LVX 1.0.2 | [`v1.0.2`](https://github.com/basster20/verse-listener-releases/releases/tag/v1.0.2) | Published as VSL 1.0.2 on 5 December 2026 |
+| LVX 1.0.1 | [`v1.0.1`](https://github.com/basster20/verse-listener-releases/releases/tag/v1.0.1) | Published as VSL 1.0.1 on 4 December 2026 |
+| LVX 1.0.0 | [`v1.0.0`](https://github.com/basster20/verse-listener-releases/releases/tag/v1.0.0) | Published as VSL 1.0.0 on 4 December 2026 |
+
 ---
 
 ## 19. Third-party notices
